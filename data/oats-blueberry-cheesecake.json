@@ -1,0 +1,61 @@
+{
+ "name": "Blueberry Cheesecake Overnight Oats",
+ "desc": "Blueberries, lemon zest and a cheesecake-style layer of Oikos over protein oats, with a graham cracker crunch. One jar, about 55 g protein.",
+ "yield": 1,
+ "prep": "PT5M",
+ "cook": "PT0M",
+ "total": "PT5M",
+ "cat": "Lunch",
+ "cuisine": "American",
+ "keywords": "overnight oats, protein oats, meal prep, high protein, high fiber",
+ "serving": "1 jar",
+ "kcal": 576,
+ "p": 55,
+ "fat": 13,
+ "fiber": 11,
+ "timeText": "5 min + overnight in the fridge",
+ "macroNote": "One jar is one serving.",
+ "ing": [
+  [
+   "50 g Quaker Old Fashioned rolled oats",
+   "about ½ cup"
+  ],
+  [
+   "240 ml Fairlife skim milk",
+   "1 cup"
+  ],
+  [
+   "31 g vanilla or chocolate whey protein powder (Optimum Nutrition)",
+   "1 scoop"
+  ],
+  [
+   "18 g Badia hemp, chia and flax seed mix, ground",
+   ""
+  ],
+  [
+   "37 g blueberries",
+   "¼ cup"
+  ],
+  [
+   "60 g Oikos Triple Zero yogurt, vanilla or plain",
+   "¼ cup, layered on top"
+  ],
+  [
+   "1 g lemon zest",
+   ""
+  ],
+  [
+   "7 g honey graham cracker, crushed",
+   "1 Tbsp, add right before eating"
+  ]
+ ],
+ "steps": [
+  "Optional: toast the dry oats in a dry pan for 3 minutes and let them cool (nutty, pie-crust flavor).",
+  "In a jar, stir together the oats, protein powder and ground seed mix while dry so the powder doesn't clump.",
+  "Pour in the milk and stir well, scraping the corners.",
+  "Stir the yogurt-free kit add-ins (blueberries, lemon zest) into the jar.",
+  "Spoon the Oikos on top as a layer; don't stir it in.",
+  "Lid on and refrigerate overnight (at least 4 hours). Keeps 3 to 4 days.",
+  "Eat cold, or microwave about 90 seconds with a splash of milk, stirring halfway. Add the crunch topping right before eating."
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Mocha Overnight Oats",
+ "desc": "Cocoa and brewed coffee in chocolate protein oats, with cacao nibs for crunch. One jar, about 50 g protein.",
+ "yield": 1,
+ "prep": "PT5M",
+ "cook": "PT0M",
+ "total": "PT5M",
+ "cat": "Lunch",
+ "cuisine": "American",
+ "keywords": "overnight oats, protein oats, meal prep, high protein, high fiber",
+ "serving": "1 jar",
+ "kcal": 536,
+ "p": 50,
+ "fat": 16,
+ "fiber": 14,
+ "timeText": "5 min + overnight in the fridge",
+ "macroNote": "One jar is one serving.",
+ "ing": [
+  [
+   "50 g Quaker Old Fashioned rolled oats",
+   "about ½ cup"
+  ],
+  [
+   "240 ml Fairlife skim milk",
+   "1 cup"
+  ],
+  [
+   "31 g vanilla or chocolate whey protein powder (Optimum Nutrition)",
+   "1 scoop"
+  ],
+  [
+   "18 g Badia hemp, chia and flax seed mix, ground",
+   ""
+  ],
+  [
+   "5 g unsweetened cocoa powder",
+   "1 Tbsp"
+  ],
+  [
+   "30 g brewed coffee",
+   "2 Tbsp"
+  ],
+  [
+   "7 g cacao nibs",
+   "1 Tbsp, add right before eating"
+  ]
+ ],
+ "steps": [
+  "Optional: toast the dry oats in a dry pan for 3 minutes and let them cool (nutty, pie-crust flavor).",
+  "In a jar, stir together the oats, protein powder and ground seed mix while dry so the powder doesn't clump.",
+  "Pour in the milk and stir well, scraping the corners.",
+  "Stir in the cocoa and the brewed coffee (chocolate protein works best here).",
+  "Lid on and refrigerate overnight (at least 4 hours). Keeps 3 to 4 days.",
+  "Eat cold, or microwave about 90 seconds with a splash of milk, stirring halfway. Add the crunch topping right before eating."
+ ]
+}
