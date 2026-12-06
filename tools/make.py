@@ -1,4 +1,6 @@
-import json, html, sys, os
+import json, html, sys, os, copy
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from scale import scale_text
 CSS=""":root{color-scheme:light dark;--bg:light-dark(#fbfcf8,#0e1711);--card:light-dark(#fff,#16231a);--ink:light-dark(#16241a,#e8f0e6);--mute:light-dark(#5d6d60,#9fb3a2);--line:light-dark(#e2e8df,#25382a);--basil:light-dark(#2e6b3b,#6cc37f)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
@@ -11,6 +13,15 @@ h2{font-size:22px;margin-top:22px}
 .macros{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .macros span{background:var(--basil);color:#fff;border-radius:99px;padding:4px 12px;font-weight:600;font-size:14px}
 ul,ol{padding-left:22px}li{margin:4px 0}"""
+def scaled(r,w):
+    """Copy of recipe r rescaled so its anchor protein weighs w grams."""
+    a=r["anchor"]; f=w/a["g"]; r=copy.deepcopy(r)
+    r["ing"]=[[scale_text(i[0],f)]+[scale_text(x,f) for x in i[1:]] for i in r["ing"]]
+    r["steps"]=[scale_text(s,f) for s in r["steps"]]
+    r["yield"]=max(1,round(r["yield"]*f))
+    r["name"]=f'{r["name"]} · {w} g {a["name"]}'
+    r["scaleNote"]=f'Scaled for {w} g of {a["name"]} (the card is built for {a["g"]} g). Same flavor ratios; servings are the same size.'
+    return r
 def page(r):
     ld={"@context":"https://schema.org","@type":"Recipe","name":r["name"],"description":r["desc"],
         "author":{"@type":"Person","name":"Basil (Chase's Kitchen Board)"},"recipeYield":f'{r["yield"]} servings',
@@ -42,7 +53,7 @@ def page(r):
 <h1>{e(r['name'])}</h1>
 <p class="meta">{e(r['cuisine'])} · {e(r['cat'])} · {r['yield']} servings · {e(r['timeText'])}</p>
 <div class="macros"><span>{r['kcal']} kcal</span><span>{r['p']} g protein</span><span>{r['fat']} g fat</span><span>{r['fiber']} g fiber</span></div>
-<p class="meta">Per serving, estimated. {e(r.get('macroNote',''))}</p>
+<p class="meta">Per serving, estimated. {e(r.get('macroNote',''))}</p>{('\n<p class="meta"><b>'+e(r['scaleNote'])+'</b></p>') if r.get('scaleNote') else ''}
 <div class="card">
 <h2>Ingredients (grams)</h2>
 <ul>
@@ -54,7 +65,7 @@ def page(r):
 <ol>
 {ols}
 </ol>
-<p class="meta">Full step-by-step card with timers, mise en place and pro tips lives on the Kitchen Board. <a href="../">All recipes</a></p>
+<p class="meta">Full step-by-step card with timers, mise en place and pro tips lives on the Kitchen Board. <a href="{e(r.get('home','../'))}">All recipes</a></p>
 </div>
 </main>
 </body>
